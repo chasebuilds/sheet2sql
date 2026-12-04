@@ -161,6 +161,10 @@ python -m ruff check . && python -m ruff format --check .
 
 Tests generate their own small workbooks in a temp folder; the only committed fixture is a 7-line CSV.
 
+## Related projects
+
+- [sql-lint-lab](https://github.com/chasebuilds/sql-lint-lab): lints the SQL that queries the migrated tables.
+
 ## License
 
 MIT
