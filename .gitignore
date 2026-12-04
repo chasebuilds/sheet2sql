@@ -1,0 +1,25 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Outputs
+sheet2sql_out/
+out/
+*.db
+*.sqlite
+report.html
+migration.md
+corpus/
+
+# Working notes
+task_plan.md
+findings.md
+progress.md
+HANDOFF.md
+notes/
