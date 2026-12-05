@@ -164,6 +164,7 @@ Tests generate their own small workbooks in a temp folder; the only committed fi
 ## Related projects
 
 - [sql-lint-lab](https://github.com/chasebuilds/sql-lint-lab): lints the SQL that queries the migrated tables.
+- [pdf2sheet](https://github.com/chasebuilds/pdf2sheet): pulls tables and bank statements out of PDFs into typed Excel first.
 
 ## License
 
